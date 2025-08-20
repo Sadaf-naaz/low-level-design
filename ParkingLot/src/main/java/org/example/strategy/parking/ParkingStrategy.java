@@ -1,0 +1,13 @@
+
+package org.example.strategy.parking;
+
+import org.example.entities.ParkingFloor;
+import org.example.entities.ParkingSpot;
+import org.example.vehicles.Vehicle;
+
+import java.util.List;
+import java.util.Optional;
+
+public interface ParkingStrategy{
+    Optional<ParkingSpot> findSpot(List<ParkingFloor> floors, Vehicle vehicle);
+}
